@@ -1,0 +1,10 @@
+C:\Users\Roman\source\repos\Adila\Adila\bin\Debug\Adila.exe.config
+C:\Users\Roman\source\repos\Adila\Adila\bin\Debug\Adila.exe
+C:\Users\Roman\source\repos\Adila\Adila\bin\Debug\Adila.pdb
+C:\Users\Roman\source\repos\Adila\Adila\obj\Debug\Adila.csproj.AssemblyReference.cache
+C:\Users\Roman\source\repos\Adila\Adila\obj\Debug\Adila.Properties.Resources.resources
+C:\Users\Roman\source\repos\Adila\Adila\obj\Debug\Adila.csproj.GenerateResource.cache
+C:\Users\Roman\source\repos\Adila\Adila\obj\Debug\Adila.csproj.CoreCompileInputs.cache
+C:\Users\Roman\source\repos\Adila\Adila\obj\Debug\Adila.exe
+C:\Users\Roman\source\repos\Adila\Adila\obj\Debug\Adila.pdb
+C:\Users\Roman\source\repos\Adila\Adila\obj\Debug\Adila.Form1.resources
